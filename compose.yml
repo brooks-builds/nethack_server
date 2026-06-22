@@ -1,0 +1,11 @@
+services:
+  nethack:
+    build: .
+    expose:
+      - 23
+    ports:
+      - 5023:23
+    networks:
+      - nethack
+networks:
+  nethack:
